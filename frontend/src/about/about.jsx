@@ -11,8 +11,8 @@ function About() {
     useEffect(()=>{
        
          const fetchData=async ()=>{
-            const result= await axios.get('http://localhost:5000/user/displayProfile');
-            const result2=await axios.get('http://localhost:5000/user/displayQ')
+            const result= await axios.get(`${import.meta.env.VITE_API_URL}/user/displayProfile`);
+            const result2=await axios.get(`${import.meta.env.VITE_API_URL}/user/displayQ`)
             
             setProfile(result?.data?.data)
             setQ(result2?.data?.data)
