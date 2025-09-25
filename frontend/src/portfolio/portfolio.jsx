@@ -25,8 +25,8 @@ function Portfolio() {
 
 useEffect(()=>{
     const fetchData=async()=>{
-        const result=await axios.get('http://localhost:5000/user/displayExp');
-        const result2=await axios.get('http://localhost:5000/user/displayProject');
+        const result=await axios.get(`${import.meta.env.VITE_API_URL}/user/displayExp`);
+        const result2=await axios.get(`${import.meta.env.VITE_API_URL}/user/displayProject`);
 
         // console.log(result2?.data?.data);
         setExp(result?.data?.data);
